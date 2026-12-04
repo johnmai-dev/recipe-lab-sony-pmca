@@ -35,6 +35,7 @@ final class IspBodies {
         { "DSC-RX100M5", "2.00", true },
         { "DSC-HX60V", "2.10", true },
         { "DSC-HX60", "2.10", true },
+        { "ILCE-7M3", "4.01", true },                       // av-cam signatures from that firmware; base is scanned
     };
 
     static final int SUPPORTED = 0, UNTESTED = 1, OLD_FW = 2, NO = 3;

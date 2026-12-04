@@ -298,7 +298,8 @@ Open **Recipe Lab** from the Application List. The live view shows the look. The
 
 **Tried on these**, each on the firmware named: A6000 (3.21), A5000 (1.10), A5100 (3.10), A6300 (2.01), A7 (3.20) and
 A7R II (4.01). **Switched on but not tried yet:** A6500 (1.06), A7R (3.20), A7S (3.20), A7 II (4.01), A7S II (3.01),
-RX100 III, IV and V (2.00) and HX60 / HX60V (2.10). On older firmware the app names the version to install, and other
+RX100 III, IV and V (2.00), HX60 / HX60V (2.10) and A7 III (4.01). The A7 III row is taken from that firmware's
+av-cam image; the app still has to be told the body is `ILCE-7M3`. On older firmware the app names the version to install, and other
 cameras say the profile does not work there yet. If it does not work on yours, hold **MENU → Save a bug report** and
 attach `RECIPLAB/REPORT.TXT` to a
 [compatibility report](https://github.com/voxivoid/recipe-lab-sony-pmca/issues/new?template=compatibility_report.yml).
