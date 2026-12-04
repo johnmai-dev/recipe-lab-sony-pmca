@@ -95,6 +95,13 @@ class IspBodiesTest {
         assertEquals(IspBodies.SUPPORTED, IspBodies.status("ILCE-5100", "3.10"));
     }
 
+    @Test void theA7M3On401IsOn() {
+        assertEquals(IspBodies.SUPPORTED, IspBodies.status("ILCE-7M3", "4.01"));
+        assertEquals(IspBodies.OLD_FW, IspBodies.status("ILCE-7M3", "3.00"));
+        assertTrue(IspBodies.bootAllowed("ILCE-7M3", "4.01"));
+        assertNull(IspBodies.refusal("ILCE-7M3", "4.01"));
+    }
+
     @Test void theAppAndTheHelperKnowTheSameBodies() throws IOException {
         List<Object[]> helper = helperRows();
         assertFalse(helper.isEmpty(), "bodies.h parsed no row");
